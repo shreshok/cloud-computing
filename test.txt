@@ -4,3 +4,7 @@ Second commit text
 
 
 implement payments features
+
+
+
+fix a payments bug
