@@ -3,3 +3,5 @@ second file Initial commit
 second commit text
 
 implement login features
+
+fix: password security
