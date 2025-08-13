@@ -1,3 +1,9 @@
 Initial commit text
 
 Second commit text
+
+implement payments features
+
+fix a payments bug
+
+implement login features
